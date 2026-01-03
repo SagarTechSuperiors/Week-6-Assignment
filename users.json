@@ -1,0 +1,51 @@
+[
+  {
+    "id": 1,
+    "name": "Sagar",
+    "city": "Dehradun",
+    "age": 21,
+    "gender": "Male"
+  },
+  {
+    "id": 2,
+    "name": "Ajay",
+    "city": "gururam",
+    "age": 23,
+    "gender": "Male"
+  },
+  {
+    "id": 3,
+    "name": "Kiran",
+    "city": "Delhi",
+    "age": 25,
+    "gender": "Female"
+  },
+  {
+    "id": 4,
+    "name": "Neha",
+    "city": "Mumbai",
+    "age": 22,
+    "gender": "Female"
+  },
+  {
+    "id": 5,
+    "name": "Sunil",
+    "city": "Bangalore",
+    "age": 24,
+    "gender": "Male"
+  },
+  {
+    "id": 6,
+    "name": "Affan",
+    "city": "saharanpur",
+    "age": 23,
+    "gender": "Male"
+  },
+  {
+    "id": 7,
+    "name": "Affan",
+    "city": "saharanpur",
+    "age": 23,
+    "gender": "Male"
+  }
+]
